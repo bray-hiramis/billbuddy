@@ -1,0 +1,74 @@
+#mainPane {
+   -fx-background-color: #FFFFFF;
+}
+
+#hBox {
+   -fx-background-color: #379da2;
+}
+
+#lblTitle {
+   -fx-text-fill: #fff;
+}
+
+#innerPane {
+   -fx-background-color: #00474B;
+   -fx-background-radius: 20px;
+   -fx-border-radius: 20px;
+}
+
+#txtBill, #txtNPeople {
+   -fx-background-color: #e2eff5;
+   -fx-border-radius: 10px;
+   -fx-background-radius: 10px;
+}
+
+RadioButton {
+    -fx-background-color: #00474B;
+    -fx-padding: 10px 15px;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-font-size: 20px;
+    -fx-text-fill: #fff;
+}
+
+RadioButton .radio {
+    -fx-background-color: #fff;
+    -fx-background-insets: 0;
+    -fx-background-radius: 999;
+    -fx-border-color: transparent;
+    -fx-padding: 6;
+}
+
+RadioButton:selected .radio {
+    -fx-background-color: #fff;
+}
+
+RadioButton:selected .dot {
+    -fx-background-color: #00474B;
+    -fx-background-radius: 999;
+}
+
+RadioButton:hover {
+    -fx-background-color: #1f8288;
+    -fx-cursor: hand;
+}
+
+#btnTip {
+   -fx-background-color: #1f8288;
+   -fx-text-fill: #fff;
+   -fx-background-radius: 20px;
+   -fx-border-radius: 20px;
+}
+
+#btnTip:hover {
+   -fx-background-color: #379da2;
+   -fx-cursor: hand;
+   -fx-scale-x: 1.04;
+   -fx-scale-y: 1.04;
+}
+
+#lblError {
+   -fx-text-fill: red;
+   -fx-font-size: 16px;
+   -fx-font-weight: 700;
+}
