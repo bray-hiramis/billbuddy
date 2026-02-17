@@ -13,7 +13,6 @@
 <?import javafx.scene.layout.Pane?>
 <?import javafx.scene.text.Font?>
 
-
 <AnchorPane fx:id="mainPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="432.0" prefWidth="709.0" stylesheets="@application.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.Controller">
    <children>
       <Pane fx:id="innerPane" layoutX="383.0" layoutY="74.0" prefHeight="347.0" prefWidth="312.0">
@@ -80,7 +79,7 @@
             <Font size="20.0" />
          </font>
       </Label>
-      <RadioButton fx:id="rb5" layoutX="14.0" layoutY="205.0" mnemonicParsing="false" text="5">
+      <RadioButton fx:id="rb5" layoutX="14.0" layoutY="205.0" mnemonicParsing="false" text="5%">
          <font>
             <Font name="Roboto Regular" size="13.0" />
          </font>
@@ -88,17 +87,17 @@
             <ToggleGroup fx:id="Tip" />
          </toggleGroup>
       </RadioButton>
-      <RadioButton fx:id="rb10" layoutX="123.0" layoutY="205.0" mnemonicParsing="false" text="10" toggleGroup="$Tip">
+      <RadioButton fx:id="rb10" layoutX="123.0" layoutY="205.0" mnemonicParsing="false" text="10%" toggleGroup="$Tip">
          <font>
             <Font name="Roboto Regular" size="13.0" />
          </font>
       </RadioButton>
-      <RadioButton fx:id="rb15" layoutX="243.0" layoutY="205.0" mnemonicParsing="false" text="15" toggleGroup="$Tip">
+      <RadioButton fx:id="rb15" layoutX="243.0" layoutY="205.0" mnemonicParsing="false" text="15%" toggleGroup="$Tip">
          <font>
             <Font name="Roboto Regular" size="13.0" />
          </font>
       </RadioButton>
-      <RadioButton fx:id="rb20" layoutX="14.0" layoutY="270.0" mnemonicParsing="false" text="20" toggleGroup="$Tip">
+      <RadioButton fx:id="rb20" layoutX="14.0" layoutY="270.0" mnemonicParsing="false" text="20%" toggleGroup="$Tip">
          <font>
             <Font name="Roboto Regular" size="13.0" />
          </font>

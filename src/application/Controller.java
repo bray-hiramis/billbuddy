@@ -28,10 +28,10 @@ public class Controller implements Initializable{
 			
 			int divisor = 100;
 			
-			double rb5Text = Double.parseDouble(rb5.getText()) / divisor;
-			double rb10Text = Double.parseDouble(rb10.getText()) / divisor;
-			double rb15Text = Double.parseDouble(rb15.getText()) / divisor;
-			double rb20Text = Double.parseDouble(rb20.getText()) / divisor;
+			double rb5Text = Double.parseDouble(rb5.getText().substring(0, rb5.getText().length() - 1)) / divisor;
+			double rb10Text = Double.parseDouble(rb10.getText().substring(0, rb10.getText().length() - 1)) / divisor;
+			double rb15Text = Double.parseDouble(rb15.getText().substring(0, rb15.getText().length() - 1)) / divisor;
+			double rb20Text = Double.parseDouble(rb20.getText().substring(0, rb20.getText().length() - 1)) / divisor;
 			
 			double billText = Double.parseDouble(txtBill.getText());
 			int nPeople = Integer.parseInt(txtNPeople.getText());
